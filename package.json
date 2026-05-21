@@ -1,0 +1,35 @@
+{
+  "name": "express",
+  "type": "module",
+  "dependencies": {
+    "express": "5.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^20.11.17",
+    "nodemon": "^3.1.14",
+    "supabase": "^2.98.2",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.22.3",
+    "typescript": "^5.9.3"
+  },
+  "version": "1.0.0",
+  "description": "practiced-API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node dist/server.js",
+    "build": "tsc -p .",
+    "dev": "nodemon src/server.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/articulatesnail/practiced-api.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/articulatesnail/practiced-api/issues"
+  },
+  "homepage": "https://github.com/articulatesnail/practiced-api#readme",
+  "keywords": []
+}
