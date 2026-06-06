@@ -23,7 +23,19 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
+package-lock.json
+
+test-results/
+
+#supabase
+utils/
+volumes/
+snippets/
+migrations/
+
+.claude/
 
 # misc
 .DS_Store
 .vercel
+.nvmrc
